@@ -12,7 +12,7 @@ Le fichier `index.html` est la page d'accueil autonome. Il reprend la direction 
 - Cette version est une proposition de travail, pas une mise en production.
 - Ne pas publier sans validation explicite du client.
 - Vérifier les informations légales, les qualifications, les horaires, les coordonnées et le formulaire avant mise en ligne.
-- Les visuels d'illustration ne sont pas des photos de chantiers de HAMDIS. Ils devront être remplacés ou validés par le client.
+- Les quatre visuels générés de la maquette locale ne sont pas encore dans ce dépôt : `images/salle-de-bains-hero.jpg`, `images/douche-italienne-beige.jpg`, `images/salle-de-bains-gris.jpg` et `images/douche-italienne-bois.jpg`. Ils sont fournis dans l'archive de prévisualisation remise séparément. Le connecteur GitHub utilisé ici ne permet pas de téléverser ces fichiers binaires ; ils doivent être ajoutés au dépôt via l'interface GitHub. Ce sont des illustrations générées, pas des photos de chantiers HAMDIS.
 - Les avis et réalisations ne doivent être affichés qu'avec des éléments réels et autorisés.
 - Vérifier la configuration Netlify du formulaire avant toute mise en production.
 
